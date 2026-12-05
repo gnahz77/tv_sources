@@ -194,5 +194,11 @@
       "detail": "https://lovedan.net",
       "isAdult": false
     }
+    {
+      "name": "🎬优质资源",
+      "url": "https://api.yyzy-tv.vip/inc/apijson.php",
+      "detail": "https://yyzy-tv.vip",
+      "isAdult": false
+    }
   ]
 }
