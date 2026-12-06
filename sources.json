@@ -1,6 +1,6 @@
 {
   "name": "sources",
-  "version": 10001,
+  "version": 10002,
   "sources": [
     {
       "name": "\uD83D\uDC2F虎牙采集·ok线路1",
@@ -193,7 +193,7 @@
       "url": "https://pz.v88.qzz.io/?url=https://lovedan.net/api.php/provide/vod",
       "detail": "https://lovedan.net",
       "isAdult": false
-    }
+    },
     {
       "name": "🎬优质资源",
       "url": "https://api.yyzy-tv.vip/inc/apijson.php",
